@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_farm"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Logo -->
+        <ImageView
+            android:id="@+id/logoImageView"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_marginTop="32dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logo" />
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/welcomeTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create your account"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#355E1A"
+            android:layout_marginTop="20dp" />
+
+        <!-- Full name -->
+        <EditText
+            android:id="@+id/editNomUser"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/input_rounded"
+            android:hint="Full Name"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:layout_marginTop="22dp"
+            android:textColor="#355E1A"
+            android:textColorHint="#89A97A"
+            android:textSize="16sp"
+            android:inputType="textPersonName" />
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/editEmail"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/input_rounded"
+            android:hint="Email"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:layout_marginTop="18dp"
+            android:textColor="#355E1A"
+            android:textColorHint="#89A97A"
+            android:textSize="16sp"
+            android:inputType="textEmailAddress" />
+
+        <!-- Password -->
+        <EditText
+            android:id="@+id/editPassword"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/input_rounded"
+            android:hint="Password"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:layout_marginTop="18dp"
+            android:textColor="#355E1A"
+            android:textColorHint="#89A97A"
+            android:textSize="16sp"
+            android:inputType="textPassword" />
+
+        <!-- Birthday with same style -->
+        <EditText
+            android:id="@+id/inputDateNaissance"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/input_rounded"
+            android:hint="Birthday"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:layout_marginTop="18dp"
+            android:textColor="#355E1A"
+            android:textColorHint="#89A97A"
+            android:textSize="16sp"
+            android:focusable="false"
+            android:clickable="true" />
+
+        <!-- Sex (spinner styled as EditText) -->
+        <Spinner
+            android:id="@+id/spinnerSexe"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/input_rounded"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:layout_marginTop="18dp"
+            android:spinnerMode="dropdown" />
+
+
+        <!-- Sign Up button -->
+        <Button
+            android:id="@+id/btnSignUp"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="26dp"
+            android:backgroundTint="#7AB23E"
+            android:text="SIGN UP"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:textSize="16sp" />
+
+        <!-- Already have account -->
+        <TextView
+            android:id="@+id/textAlreadyAccount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Already have an account?"
+            android:textColor="#355E1A"
+            android:layout_marginTop="18dp"
+            android:textSize="15sp" />
+
+    </LinearLayout>
+</ScrollView>
